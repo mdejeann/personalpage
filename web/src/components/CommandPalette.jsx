@@ -1,3 +1,4 @@
+import { asset } from "../lib/asset.js";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
@@ -49,7 +50,7 @@ export default function CommandPalette({ open, setOpen }) {
       { group: t("cmd.actions"), icon: "@", label: t("cmd.copy"), hint: EMAIL, run: () => copyText(EMAIL) },
       { group: t("cmd.actions"), icon: "↗", label: t("cmd.github"), hint: "github.com/mdejeann", run: ext(GITHUB) },
       { group: t("cmd.actions"), icon: "↗", label: t("cmd.linkedin"), run: ext(LINKEDIN) },
-      ...cvFiles(lang).map(([f, l]) => ({ group: t("cmd.actions"), icon: "⤓", label: `${t("cmd.cv")} · ${l}`, run: ext(`/assets/cv/${f}`) })),
+      ...cvFiles(lang).map(([f, l]) => ({ group: t("cmd.actions"), icon: "⤓", label: `${t("cmd.cv")} · ${l}`, run: ext(asset(`/assets/cv/${f}`)) })),
     ];
     const n = q.trim().toLowerCase().normalize("NFD").replace(/\p{Diacritic}/gu, "");
     if (!n) return all;

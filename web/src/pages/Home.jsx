@@ -1,3 +1,4 @@
+import { asset } from "../lib/asset.js";
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { AnimatePresence, motion, useReducedMotion, useScroll, useTransform } from "framer-motion";
@@ -129,7 +130,7 @@ function Hero() {
       <motion.div className="wrap hero-grid" style={{ y, opacity: fade }}>
         <motion.div variants={container} initial="hidden" animate="show">
           <motion.div className="hero-avatar-row" variants={item}>
-            <SafeImage src="/img/matias.webp" srcSet="/img/matias-400.webp 400w, /img/matias.webp 800w" sizes="96px" alt="Matias Dejean" className="avatar avatar-hero" loading="eager" />
+            <SafeImage src={asset("/img/matias.webp")} srcSet={`${asset("/img/matias-400.webp")} 400w, ${asset("/img/matias.webp")} 800w`} sizes="96px" alt="Matias Dejean" className="avatar avatar-hero" loading="eager" />
           </motion.div>
           <motion.p className="hero-hi mono" variants={item}>
             <span className="dot" aria-hidden="true" /> {t("hero.hi")}
@@ -400,7 +401,7 @@ function Contact() {
           {t("contact.big")}<span className="accent">.</span>
         </motion.h3>
         <div className="contact-intro">
-          <SafeImage src="/img/matias-400.webp" alt="Matias Dejean" className="avatar avatar-contact" />
+          <SafeImage src={asset("/img/matias-400.webp")} alt="Matias Dejean" className="avatar avatar-contact" />
           <p className="lead">{t("contact.lead")}</p>
         </div>
 
@@ -419,7 +420,7 @@ function Contact() {
             <span className="mono label">LinkedIn</span><span>Matias Dejean</span><span className="arrow" aria-hidden="true">↗</span>
           </TiltCard>
           {cvFiles(lang).map(([file, label]) => (
-            <TiltCard as="a" key={file} className="contact-item cv-item" href={`/assets/cv/${file}`} target="_blank" rel="noopener" max={6}>
+            <TiltCard as="a" key={file} className="contact-item cv-item" href={asset(`/assets/cv/${file}`)} target="_blank" rel="noopener" max={6}>
               <span className="mono label">{t("cv.title")} · PDF</span><span>{label}</span><span className="arrow" aria-hidden="true">⤓</span>
             </TiltCard>
           ))}

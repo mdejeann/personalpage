@@ -1,3 +1,4 @@
+import { asset } from "../lib/asset.js";
 // Single source of truth for projects and experience/education entries.
 // Every translatable field is { es, en }. Slugs become the routes
 // /proyectos/:slug and /experiencia/:slug.
@@ -75,9 +76,9 @@ export const projects = [
     stack: ["React 19", "TypeScript", "tRPC", "Drizzle", "MySQL", "Vitest"],
     repo: "https://github.com/mdejeann/Cumbrecert",
     liveUrl: "https://cumbrecert-mdv3jupj.manus.space/",
-    cover: "/img/cumbrecert-admin.webp",
+    cover: asset("/img/cumbrecert-admin.webp"),
     images: [
-      { src: "/img/cumbrecert-admin.webp", alt: { es: "Dashboard del panel de administración de CumbreCert", en: "CumbreCert admin panel dashboard" } },
+      { src: asset("/img/cumbrecert-admin.webp"), alt: { es: "Dashboard del panel de administración de CumbreCert", en: "CumbreCert admin panel dashboard" } },
     ],
   },
   {
@@ -193,9 +194,9 @@ export const experience = [
       },
     ],
     stack: ["AWS", "PS5", { es: "Atención bilingüe", en: "Bilingual support" }],
-    cover: "/img/aws-builder-center.webp",
+    cover: asset("/img/aws-builder-center.webp"),
     images: [
-      { src: "/img/aws-builder-center.webp", alt: { es: "Escenario del AWS Builder Center con el lema «Start here, go anywhere»", en: "AWS Builder Center stage with the motto “Start here, go anywhere”" } },
+      { src: asset("/img/aws-builder-center.webp"), alt: { es: "Escenario del AWS Builder Center con el lema «Start here, go anywhere»", en: "AWS Builder Center stage with the motto “Start here, go anywhere”" } },
     ],
   },
   {
@@ -279,7 +280,7 @@ export const testimonials = [
     business: { es: "Peluquería", en: "Barbershop" },
     project: { es: "Sitio web para mostrar sus cortes", en: "Website to showcase their haircuts" },
     quote: null, // { es: "…", en: "…" }
-    photo: "/img/reviews/peluqueria.webp",
+    photo: asset("/img/reviews/peluqueria.webp"),
   },
   {
     id: "ferreteria",
@@ -287,7 +288,7 @@ export const testimonials = [
     business: { es: "Ferretería", en: "Hardware store" },
     project: { es: "Software para organizar el inventario", en: "Inventory management software" },
     quote: null,
-    photo: "/img/reviews/ferreteria.webp",
+    photo: asset("/img/reviews/ferreteria.webp"),
   },
   {
     id: "inmobiliaria",
@@ -295,6 +296,6 @@ export const testimonials = [
     business: { es: "Inmobiliaria", en: "Real estate agency" },
     project: { es: "Herramienta para organizar costos de venta y alquiler", en: "Tool to organize sale and rental costs" },
     quote: null,
-    photo: "/img/reviews/inmobiliaria.webp",
+    photo: asset("/img/reviews/inmobiliaria.webp"),
   },
 ];
