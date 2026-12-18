@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Redirigiendo…</title>
+  <script>
+    // SPA fallback for static hosts without rewrites (e.g. GitHub Pages):
+    // remember the requested route and load the app, which restores it.
+    try { sessionStorage.setItem("spa-redirect", location.pathname + location.search + location.hash); } catch (e) {}
+    location.replace("/");
+  </script>
+</head>
+<body></body>
+</html>

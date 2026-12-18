@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 680" width="600" height="680">
+<title>MDG Digital &amp; Software Solutions</title>
+<g color="#14213D">
+<path d="M426.1 161.5 A160 160 0 1 0 458.4 282.3 L388.4 282.3" fill="none" stroke="#14213D" stroke-width="30" stroke-linejoin="miter" stroke-linecap="butt"/>
+<g transform="translate(278.0 258.0) scale(1.312) translate(-303 -260)">
+<path d="M238.0 204 L270.0 286 L302.0 204" fill="none" stroke="#B3262E" stroke-width="12" stroke-linejoin="miter" stroke-miterlimit="10"/>
+<path d="M312 196 H324 A64.0 64.0 0 0 1 324 324 H312 V310 H324 A50.0 50.0 0 0 0 324 210 H312 Z" fill="#14213D"/>
+<rect x="222" y="196" width="32" height="6" fill="#B3262E"/>
+<rect x="228" y="196" width="20" height="128" fill="#B3262E"/>
+<rect x="222" y="318" width="32" height="6" fill="#B3262E"/>
+<rect x="286" y="196" width="32" height="6" fill="#B3262E"/>
+<rect x="292" y="196" width="20" height="128" fill="#B3262E"/>
+<rect x="286" y="318" width="32" height="6" fill="#B3262E"/>
+</g>
+</g>
+<text x="300" y="560" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="84" font-weight="700" letter-spacing="18" fill="#14213D">MDG</text>
+<line x1="120" y1="600" x2="480" y2="600" stroke="#B3262E" stroke-width="3"/>
+<text x="300" y="640" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="21" font-weight="500" letter-spacing="3" fill="#14213D">DIGITAL &amp; SOFTWARE SOLUTIONS</text>
+</svg>

@@ -37,3 +37,22 @@ build/
 
 ### Mac OS ###
 .DS_Store
+
+### Web (Vite/React) ###
+node_modules/
+web/dist/
+.vercel/
+.netlify/
+.env
+.env.*
+!.env.example
+*.log
+
+### Local backups (kept on disk, not in the repo) ###
+backup-*/
+
+### IntelliJ personal files ###
+.idea/workspace.xml
+.idea/shelf/
+.idea/usage.statistics.xml
+.idea/dictionaries/

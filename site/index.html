@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Matias Dejean — MDG Digital &amp; Software Solutions</title>
+  <meta name="description" content="Portfolio de Matias Dejean: estudiante de Ingeniería Informática (FIUBA). Desarrollo de software, web, IA y datos.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Saltar al contenido</a>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="MDG Digital & Software Solutions">
+        <svg class="brand-logo" viewBox="90 50 420 420" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+<path d="M426.1 161.5 A160 160 0 1 0 458.4 282.3 L388.4 282.3" fill="none" stroke="currentColor" stroke-width="30" stroke-linejoin="miter" stroke-linecap="butt"/>
+<g transform="translate(278.0 258.0) scale(1.312) translate(-303 -260)">
+<path d="M238.0 204 L270.0 286 L302.0 204" fill="none" stroke="#B3262E" stroke-width="12" stroke-linejoin="miter" stroke-miterlimit="10"/>
+<path d="M312 196 H324 A64.0 64.0 0 0 1 324 324 H312 V310 H324 A50.0 50.0 0 0 0 324 210 H312 Z" fill="currentColor"/>
+<rect x="222" y="196" width="32" height="6" fill="#B3262E"/>
+<rect x="228" y="196" width="20" height="128" fill="#B3262E"/>
+<rect x="222" y="318" width="32" height="6" fill="#B3262E"/>
+<rect x="286" y="196" width="32" height="6" fill="#B3262E"/>
+<rect x="292" y="196" width="20" height="128" fill="#B3262E"/>
+<rect x="286" y="318" width="32" height="6" fill="#B3262E"/>
+</g>
+</svg>
+        <span class="brand-text">Digital &amp; Software Solutions</span>
+      </a>
+      <nav class="nav-links" aria-label="Principal">
+        <a href="#servicios" data-i18n="nav.services">Servicios</a>
+        <a href="#proyectos" data-i18n="nav.projects">Proyectos</a>
+        <a href="#experiencia" data-i18n="nav.experience">Experiencia</a>
+        <a href="#skills" data-i18n="nav.skills">Habilidades</a>
+        <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+      </nav>
+      <div class="nav-tools">
+        <div class="lang" role="group" aria-label="Idioma / Language">
+          <button type="button" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="theme-toggle" aria-label="Cambiar tema" data-i18n-aria="theme">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.39 5.39 0 0 1-4.4 2.26 5.4 5.4 0 0 1-3.14-9.8C12.92 3.04 12.46 3 12 3z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div>
+          <h1 class="hero-name">Matias Dejean</h1>
+          <p class="lead" data-i18n="hero.lead">Estudiante de 3.er año de Ingeniería Informática en la UBA. Construyo software web, juegos y proyectos de machine learning, con foco en arquitectura limpia y trabajo en equipo.</p>
+          <div class="cta">
+            <a class="btn primary" href="#proyectos" data-i18n="hero.cta1">Ver proyectos</a>
+            <a class="btn" href="#contacto" data-i18n="hero.cta2">Contactame</a>
+          </div>
+          <ul class="hero-meta mono">
+            <li>📍 Buenos Aires, Argentina</li>
+            <li>🎓 FIUBA · <span data-i18n="hero.degree">Ingeniería Informática</span></li>
+          </ul>
+        </div>
+        <aside class="terminal" aria-hidden="true">
+          <div class="term-bar"><i></i><i></i><i></i><span class="mono">~/mdg</span></div>
+          <pre class="mono"><span class="c">$</span> whoami
+matias.dejean
+<span class="c">$</span> cat stack.txt
+python · javascript · typescript
+sql · c · r · gdscript
+<span class="c">$</span> ls proyectos/
+EscapeFromZonaSur/  CumbreCert/
+BalancinTenaz/      racing-astar/
+kiwi-vision/
+<span class="c">$</span> <span class="caret">▍</span></pre>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="servicios" class="section">
+      <div class="wrap">
+        <h2 class="section-title"><span class="mono num">01</span> <span data-i18n="services.title">Qué hago</span></h2>
+        <div class="cards three">
+          <article class="card">
+            <div class="icon">⌘</div>
+            <h3 data-i18n="services.web.t">Desarrollo web full-stack</h3>
+            <p data-i18n="services.web.d">Aplicaciones con frontend, API y base de datos: autenticación, paneles de administración, CRUD y validación de endpoints.</p>
+          </article>
+          <article class="card">
+            <div class="icon">◎</div>
+            <h3 data-i18n="services.ai.t">IA y datos</h3>
+            <p data-i18n="services.ai.d">Preparación y anotación de datasets, preprocesamiento, clasificación de imágenes y detección de objetos con Python.</p>
+          </article>
+          <article class="card">
+            <div class="icon">▲</div>
+            <h3 data-i18n="services.games.t">Juegos y algoritmos</h3>
+            <p data-i18n="services.games.d">Arquitecturas modulares en Godot 4, generación procedural, navegación con A* e IA con behavior trees.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="proyectos" class="section alt">
+      <div class="wrap">
+        <h2 class="section-title"><span class="mono num">02</span> <span data-i18n="projects.title">Proyectos</span></h2>
+        <div class="projects">
+
+          <article class="project featured">
+            <div class="project-head">
+              <h3>Escape From Zona Sur</h3>
+              <span class="tag live" data-i18n="tag.wip">En desarrollo</span>
+            </div>
+            <p class="project-sub" data-i18n="p.efzs.sub">Extraction shooter en primera persona · Proyecto personal</p>
+            <p data-i18n="p.efzs.d">Ambientado en la Zona Sur del Gran Buenos Aires. Arquitectura modular desacoplada: jugador, enemigos, inventario, audio y UI se comunican por señales a través de un EventBus central, sin referencias cruzadas.</p>
+            <ul class="bullets">
+              <li data-i18n="p.efzs.b1">IA de facciones con behavior trees (Beehave)</li>
+              <li data-i18n="p.efzs.b2">Inventario con peso y durabilidad, loot tables y audio espacial</li>
+              <li data-i18n="p.efzs.b3">Desarrollo organizado con siete agentes de GitHub Copilot, con contexto documentado por área</li>
+            </ul>
+            <ul class="chips mono"><li>Godot 4</li><li>GDScript</li><li>Beehave</li><li>EventBus</li></ul>
+            <a class="link" href="https://github.com/mdejeann/EscapeFromZonaSur" target="_blank" rel="noopener">github.com/mdejeann/EscapeFromZonaSur ↗</a>
+          </article>
+
+          <article class="project">
+            <div class="project-head">
+              <h3>CumbreCert</h3>
+              <span class="tag" data-i18n="tag.web">Web</span>
+            </div>
+            <p class="project-sub" data-i18n="p.cc.sub">Plataforma de certificación digital para senderistas</p>
+            <p data-i18n="p.cc.d">Los usuarios estudian módulos de formación, rinden exámenes y obtienen un certificado digital con código QR verificable.</p>
+            <ul class="chips mono"><li>React 19</li><li>TypeScript</li><li>tRPC</li><li>Drizzle</li><li>MySQL</li><li>Vitest</li></ul>
+            <a class="link" href="https://github.com/mdejeann/Cumbrecert" target="_blank" rel="noopener" data-i18n="link.repo">Ver repositorio ↗</a>
+          </article>
+
+          <article class="project">
+            <div class="project-head">
+              <h3>Balancín Manual TENAZ</h3>
+              <span class="tag" data-i18n="tag.web">Web</span>
+            </div>
+            <p class="project-sub" data-i18n="p.bt.sub">Sitio y panel de administración para un fabricante industrial</p>
+            <p data-i18n="p.bt.d">Landing responsive con catálogo de productos y formulario de contacto, más un panel con autenticación por sesión, CRUD de productos con carga de imágenes y bandeja de consultas.</p>
+            <ul class="chips mono"><li>Node.js</li><li>Express</li><li>SQLite</li><li>Vanilla JS</li></ul>
+            <a class="link" href="https://github.com/mdejeann/balancinmanual" target="_blank" rel="noopener" data-i18n="link.repo">Ver repositorio ↗</a>
+          </article>
+
+          <article class="project">
+            <div class="project-head">
+              <h3 data-i18n="p.race.t">Juego de autos con mapa procedural</h3>
+              <span class="tag" data-i18n="tag.fiuba">FIUBA · 2025</span>
+            </div>
+            <p data-i18n="p.race.d">Generación de grafos navegables y conexos para construir el entorno dinámicamente. Algoritmo A* para navegación de baja latencia, optimizando FPS y memoria. Ciclo de desarrollo con Scrum.</p>
+            <ul class="chips mono"><li>A*</li><li data-i18n="chip.graphs">Grafos</li><li>Scrum</li></ul>
+          </article>
+
+          <article class="project">
+            <div class="project-head">
+              <h3 data-i18n="p.ml.t">Machine Learning para visión por computadora</h3>
+              <span class="tag" data-i18n="tag.ml">ML · 2024</span>
+            </div>
+            <p data-i18n="p.ml.d">Dataset propio de imágenes de kiwi anotado a mano (bounding boxes y clases), preprocesamiento y aumento de datos, y evaluación de modelos de clasificación y detección de objetos, con flujos automatizados en Python y Shell.</p>
+            <ul class="chips mono"><li>Python</li><li>Shell</li><li data-i18n="chip.detection">Detección de objetos</li></ul>
+          </article>
+
+        </div>
+        <p class="more"><a class="link" href="https://github.com/mdejeann" target="_blank" rel="noopener" data-i18n="projects.more">Más en GitHub ↗</a></p>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE + EDUCATION -->
+    <section id="experiencia" class="section">
+      <div class="wrap">
+        <h2 class="section-title"><span class="mono num">03</span> <span data-i18n="exp.title">Experiencia y educación</span></h2>
+        <div class="two-col">
+          <ol class="timeline">
+            <li>
+              <span class="when mono" data-i18n="exp.promo.when">Septiembre 2025</span>
+              <h3 data-i18n="exp.promo.t">Promotor de Tecnología</h3>
+              <p class="org">PlayStation / Amazon Web Services</p>
+              <p data-i18n="exp.promo.d">Demostraciones técnicas de PS5 y asistencia a usuarios en la creación de cuentas AWS e inscripción en cursos gratuitos, en un evento de tecnología masivo. Consultas en inglés y español.</p>
+            </li>
+            <li>
+              <span class="when mono" data-i18n="exp.web.when">Marzo – Julio 2025</span>
+              <h3 data-i18n="exp.web.t">Desarrollador Web (Freelance)</h3>
+              <p class="org">FIUBA</p>
+              <p data-i18n="exp.web.d">Plataforma web temática de Dungeons &amp; Dragons para uso interno de la facultad, en equipo. Bases de datos SQL de usuarios, credenciales y personajes; autenticación y autorización; validación de API con Postman.</p>
+            </li>
+          </ol>
+          <ol class="timeline">
+            <li>
+              <span class="when mono" data-i18n="edu.uba.when">2024 – Presente</span>
+              <h3 data-i18n="edu.uba.t">Ingeniería Informática</h3>
+              <p class="org">Universidad de Buenos Aires (FIUBA)</p>
+              <p data-i18n="edu.uba.d">Cursando 3.er año. Materias relevantes: TDA, Paradigmas de la Programación y Modelación Numérica.</p>
+            </li>
+            <li>
+              <span class="when mono">2018 – 2023</span>
+              <h3 data-i18n="edu.cnba.t">Bachiller Nacional</h3>
+              <p class="org">Colegio Nacional de Buenos Aires (UBA)</p>
+              <p data-i18n="edu.cnba.d">Egresado con mención en Ciencias Exactas, Ciencias Naturales e Ingeniería.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section alt">
+      <div class="wrap">
+        <h2 class="section-title"><span class="mono num">04</span> <span data-i18n="skills.title">Habilidades</span></h2>
+        <div class="skills">
+          <div>
+            <h3 data-i18n="skills.lang">Lenguajes</h3>
+            <ul class="chips mono"><li>Python</li><li>JavaScript</li><li>TypeScript</li><li>SQL</li><li>Shell (Bash)</li><li>C</li><li>R</li><li>GDScript</li></ul>
+          </div>
+          <div>
+            <h3 data-i18n="skills.tools">Herramientas</h3>
+            <ul class="chips mono"><li>Git</li><li>GitHub</li><li>GitHub Copilot</li><li>Postman</li><li>MySQL</li><li>PostgreSQL</li><li>Godot 4</li><li>RStudio</li></ul>
+          </div>
+          <div>
+            <h3 data-i18n="skills.ml">Machine Learning</h3>
+            <ul class="chips mono"><li data-i18n="skills.ml1">Preparación de datasets</li><li data-i18n="skills.ml2">Clasificación de imágenes</li><li data-i18n="chip.detection">Detección de objetos</li></ul>
+          </div>
+          <div>
+            <h3 data-i18n="skills.method">Metodologías</h3>
+            <ul class="chips mono"><li>Scrum</li><li data-i18n="skills.m2">Programación orientada a objetos</li><li data-i18n="skills.m3">Testing de software</li></ul>
+          </div>
+          <div>
+            <h3 data-i18n="skills.spoken">Idiomas</h3>
+            <ul class="chips mono"><li data-i18n="skills.s1">Español · nativo</li><li data-i18n="skills.s2">Inglés · intermedio-avanzado</li><li data-i18n="skills.s3">Francés · básico</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contacto" class="section contact">
+      <div class="wrap">
+        <h2 class="section-title"><span class="mono num">05</span> <span data-i18n="contact.title">Contacto</span></h2>
+        <p class="lead" data-i18n="contact.lead">¿Tenés un proyecto en mente? Escribime y lo charlamos.</p>
+        <div class="contact-grid">
+          <a class="contact-item" href="mailto:mdejean@fi.uba.ar"><span class="mono label">Email</span><span>mdejean@fi.uba.ar</span></a>
+          <a class="contact-item" href="https://github.com/mdejeann" target="_blank" rel="noopener"><span class="mono label">GitHub</span><span>github.com/mdejeann</span></a>
+          <a class="contact-item" href="https://www.linkedin.com/in/matias-dejean-gonzalez-5977571a9/" target="_blank" rel="noopener"><span class="mono label">LinkedIn</span><span>Matias Dejean</span></a>
+        </div>
+        <div class="cv">
+          <h3 data-i18n="cv.title">Descargar CV</h3>
+          <div class="cv-links" data-cv-lang="es">
+            <a class="btn" href="assets/cv/Matias-Dejean-Desarrollo-Software-ES.pdf" target="_blank" rel="noopener">Desarrollo de Software (PDF)</a>
+            <a class="btn" href="assets/cv/Matias-Dejean-IA-Datos-ES.pdf" target="_blank" rel="noopener">IA y Datos (PDF)</a>
+          </div>
+          <div class="cv-links" data-cv-lang="en" hidden>
+            <a class="btn" href="assets/cv/Matias-Dejean-Software-Developer-EN.pdf" target="_blank" rel="noopener">Software Developer (PDF)</a>
+            <a class="btn" href="assets/cv/Matias-Dejean-AI-Data-EN.pdf" target="_blank" rel="noopener">AI &amp; Data (PDF)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner mono">
+      <span>© <span id="year">2026</span> MDG Digital &amp; Software Solutions</span>
+      <span data-i18n="footer.made">Hecho a mano en Buenos Aires</span>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
